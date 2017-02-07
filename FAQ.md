@@ -8,41 +8,41 @@
     5.  [Which version of Java does Pellet require?](#which-version-of-java-does-pellet-require)
     6.  [How do I file a Pellet bug report?](#how-do-i-file-a-pellet-bug-report)
 *   Configuration
-    1.  [How can I control logging messages printed by Pellet?](#logging)
-    2.  [How is Pellet configured?](#config)
+    1.  [How can I control logging messages printed by Pellet?](#how-can-i-control-logging-messages-printed-by-pellet)
+    2.  [How is Pellet configured?](#how-is-pellet-configured)
 *   Reasoning
-    1.  [Does Pellet reason with OWL-Full ontologies?](#owl-full)
-    2.  [Does Pellet support closed world reasoning?](#closed-world)
-    3.  [Does Pellet support the Unique Name Assumption (UNA)?](#una)
-    4.  [Does Pellet support rules? SWRL? Which Builtins?](#rules)
-    5.  [What is punning? Does Pellet support punning?](#punning)
-    6.  [Does Pellet support incremental reasoning?](#incremental-reasoning)
+    1.  [Does Pellet reason with OWL-Full ontologies?](#does-pellet-reason-with-owl-full-ontologies)
+    2.  [Does Pellet support closed world reasoning?](#does-pellet-support-closed-world-reasoning)
+    3.  [Does Pellet support the Unique Name Assumption (UNA)?](#does-pellet-support-the-unique-name-assumption--una)
+    4.  [Does Pellet support rules? SWRL? Which Builtins?](#does-pellet-support-rules-swrl-which-builtins)
+    5.  [What is punning? Does Pellet support punning?](#what-is-punning-does-pellet-support-punning)
+    6.  [Does Pellet support incremental reasoning?](#does-pellet-support-incremental-reasoning)
 *   Query
-    1.  [How can I answer SPARQL queries with Pellet?](#answering-queries)
+    1.  [How can I answer SPARQL queries with Pellet?](#how-can-i-answer-sparql-queries-with-pellet)
     2.  [What is an ABox query?](#what-is-an-abox-query)
 *   Jena Interface
-    1.  [How can I use Pellet with Jena?](#using-pellet-in-jena)
-    2.  [How do I use Pellet with Jena concurrently?](#jena-concurrency)
-    3.  [Why does Pellet produce different results than the Jena OWL reasoner?](#different-results)
-    4.  [Why does Pellet run slowly in TopBraid Composer?](#topbraid-composer)
-    5.  [What is the difference between the Pellet and Jena query engines?](#query-engines)
-    6.  [How can I extract all inferences?](#extract-all-inferences)
+    1.  [How can I use Pellet with Jena?](#how-can-i-use-pellet-with-jena)
+    2.  [How do I use Pellet with Jena concurrently?](#how-do-i-use-pellet-with-jena-concurrently)
+    3.  [Why does Pellet produce different results than the Jena OWL reasoner?](#why-does-pellet-produce-different-results-than-the-jena-owl-reasoner)
+    4.  [Why does Pellet run slowly in TopBraid Composer?](#why-does-pellet-run-slowly-in-topbraid-composer)
+    5.  [What is the difference between the Pellet and Jena query engines?](#what-is-the-difference-between-the-pellet-and-jena-query-engines)
+    6.  [How can I extract all inferences?](#how-can-i-extract-all-inferences)
     7.  [How can I use Pellet with a different version of Jena?](#different-jena-version)
 *   OWL-API Interface
-    1.  [How can I use Pellet with OWL-API?](#owl-api)
-    2.  [How can the reasoner be updated after a loaded ontology is modified?](#owlapi-update)
-    3.  [How can I run SPARQL queries with OWLAPI?](#owlapi-sparql)
+    1.  [How can I use Pellet with OWL-API?](#how-can-i-use-pellet-with-owl--api)
+    2.  [How can the reasoner be updated after a loaded ontology is modified?](#how-can-the-reasoner-be-updated-after-a-loaded-ontology-is-modified)
+    3.  [How can I run SPARQL queries with OWLAPI?](#how-can-i-answer-sparql-queries-with-pellet)
 *   Protégé
-    1.  [How can I use Pellet with Protégé 4?](#protege4)
-    2.  [What version of Pellet is included in the Pellet Reasoner Plug-in for Protégé 4?](#p4p-version)
+    1.  [How can I use Pellet with Protégé 4?](#how-can-i-use-pellet-with-protégé-4)
+    2.  [What version of Pellet is included in the Pellet Reasoner Plug-in for Protégé 4?](#what-version-of-pellet-is-included-in-the-pellet-reasoner-plug-in-for-protégé-4)
 *   DIG Interface
-    1.  [How can I use Pellet with Protégé 3.x?](#protege)
+    1.  [How can I use Pellet with Protégé 3.x?](#how-can-i-use-pellet-with-protégé-3x)
 *   KRSS
-    1.  [How can I process KRSS files with Pellet?](#process-krss)
-    2.  [What parts of the KRSS syntax does Pellet support?](#krss-support)
+    1.  [How can I process KRSS files with Pellet?](#how-can-i-process-krss-files-with-pellet)
+    2.  [What parts of the KRSS syntax does Pellet support?](#what-parts-of-the-krss-syntax-does-pellet-support)
 *   Tuning Performance
-    1.  [How can I tune Pellet for ontologies with rules?](#tuning-rules)
-    2.  [How do I debug classification performance issues in my ontology using logging?](#logging-performance)
+    1.  [How can I tune Pellet for ontologies with rules?](#how-can-i-tune-pellet-for-ontologies-with-rules)
+    2.  [How do I debug classification performance issues in my ontology using logging?](#how-do-i-debug-classification-performance-issues-in-my-ontology-using-logging)
 
 ### General
 
